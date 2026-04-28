@@ -1,0 +1,182 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #696969;
+}
+
+.sprite {
+    display: grid;
+    max-width: 1600px;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-template-rows: 1fr 1fr 1fr;
+    grid-template-areas:
+        "cake bred pie"
+        "choko cookie donut";
+    background-color: #696969;
+    align-items: center;
+    justify-items: center;
+}
+
+.link1 {
+    text-decoration: none;
+    cursor: pointer;
+    font-family: "Great Vibes", cursive;
+    font-weight: 800;
+    font-style: normal;
+    color: #DEB887;
+    font-size: 1.5rem;
+}
+
+.nav {
+    display: flex;
+    justify-content: flex-end;
+    position: sticky;
+    top: 0;
+    background-color: #696969;
+    z-index: 100;
+    gap: 20px;
+}
+
+.nav a {
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 2rem;
+    margin-bottom: 0px;
+    font-family: "Great Vibes", cursive;
+    font-weight: 800;
+    font-style: normal;
+    color: #DEB887;
+}
+
+.grid-title {
+    display: grid;
+    place-items: left;
+    text-align: left;
+    margin: 0;
+}
+
+.grid-title a {
+    text-decoration: none;
+    color: #FDF5E6;
+    cursor: pointer;
+}
+
+.sprite-icon {
+    background-size: 735px 489px;
+    background: url('../pictures/sprait1.png') no-repeat -170px -62px;
+    width: 61px;
+    height: 57px;
+}
+
+.sprite-icon1 {
+    background-size: 735px 489px;
+    background: url('../pictures/sprait1.png') no-repeat -375px -54px;
+    width: 76px;
+    height: 65px;
+}
+
+.sprite-icon2 {
+    background-size: 735px 489px;
+    background: url('../pictures/sprait1.png') no-repeat -487px -71px;
+    width: 80px;
+    height: 42px;
+}
+
+
+.sprite-icon3 {
+    background-size: 735px 489px;
+    background: url('../pictures/sprait1.png') no-repeat -264px -377px;
+    width: 87px;
+    height: 51px;
+}
+
+.sprite-icon4 {
+    background-size: 735px 489px;
+    background: url('../pictures/sprait1.png') no-repeat -170px -278px;
+    width: 81px;
+    height: 46px;
+}
+
+.sprite-icon5 {
+    background-size: 735px 489px;
+    background: url('../pictures/sprait1.png') no-repeat -489px -172px;
+    width: 75px;
+    height: 50px;
+}
+
+.grid1 {
+    grid-area: cake;
+    font-family: "Pacifico", cursive;
+    font-weight: 400;
+    font-style: normal;
+    color: #FDF5E6;
+    padding: 20px;
+}
+
+.grid2 {
+    grid-area: bred;
+    font-family: "Pacifico", cursive;
+    font-weight: 400;
+    font-style: normal;
+    color: #FDF5E6;
+    padding: 20px;
+}
+
+.grid3 {
+    grid-area: pie;
+    font-family: "Pacifico", cursive;
+    font-weight: 400;
+    font-style: normal;
+    color: #FDF5E6;
+    padding: 20px;
+}
+
+.grid4 {
+    grid-area: choko;
+    font-family: "Pacifico", cursive;
+    font-weight: 400;
+    font-style: normal;
+    color: #FDF5E6;
+    padding: 20px;
+}
+
+.grid5 {
+    grid-area: cookie;
+    font-family: "Pacifico", cursive;
+    font-weight: 400;
+    font-style: normal;
+    color: #FDF5E6;
+    padding: 20px;
+}
+
+.grid6 {
+    grid-area: donut;
+    font-family: "Pacifico", cursive;
+    font-weight: 400;
+    font-style: normal;
+    color: #FDF5E6;
+    padding: 20px;
+}
+
+@media (max-width: 768px) {
+    .sprite {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "cake" "bred" "pie" "choko" "cookie" "donut";
+        padding: 5px;
+        margin: 0
+    }
+
+    .item-span-2 {
+        grid-column: 1 / 2;
+    }
+
+    .nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        padding: 3px;
+    }
+}

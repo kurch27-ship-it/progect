@@ -1,0 +1,222 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    border: box-sizing;
+    max-width: 1600px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-areas:
+        "nav nav nav"
+        "img img img"
+        "fon fon fon";
+}
+
+.link2 {
+    text-decoration: none;
+    cursor: pointer;
+    font-family: "Great Vibes", cursive;
+    font-weight: 800;
+    font-style: normal;
+    color: #A0522D;
+    font-size: 1.5rem;
+}
+
+.nav {
+    position: sticky;
+    top: 0;
+    background-color: white;
+    z-index: 100;
+    grid-area: nav;
+    justify-items: end;
+    text-align: right;
+}
+
+.nav a {
+    margin-right: 20px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 2rem;
+    padding: 6px 0;
+    margin-bottom: 0px;
+    font-family: "Great Vibes", cursive;
+    font-style: normal;
+    color: #A0522D;
+}
+
+.image {
+    grid-area: img;
+    position: relative;
+}
+
+.fone {
+    position: relative;
+    background-image: url('../pictures/fon.png');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    grid-area: fon;
+    height: 957px;
+}
+
+.icon {
+    position: absolute;
+    top: 75%;
+    left: 0%;
+    right: 100%;
+    bottom: 25%;
+}
+
+.image img {
+    position: relative;
+    width: 100%;
+    height: 100% object-fit cover;
+    display: block;
+}
+
+.adress {
+    position: absolute;
+    top: 45%;
+    left: 13%;
+    right: 87%;
+    bottom: 55%;
+    font-family: "Great Vibes", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.5em;
+
+}
+
+.contacts {
+    display: grid;
+    white-space: nowrap;
+    position: absolute;
+    top: 62%;
+    left: 13%;
+    right: 87%;
+    bottom: 38%;
+    font-family: "Great Vibes", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.5em;
+}
+
+.image p {
+    display: grid;
+    white-space: nowrap;
+    position: absolute;
+    top: 55%;
+    left: 30%;
+    right: 70%;
+    bottom: 45%;
+    font-family: "Pacifico", cursive;
+    font-weight: 400;
+    font-style: normal;
+    color: white;
+    font-size: 5em;
+    font-weight: bold;
+    text-align: center;
+    text-shadow: 2px 2px 4px #000000;
+    z-index: 10;
+}
+
+.back {
+    display: grid;
+    white-space: nowrap;
+    position: absolute;
+    color: #ccc;
+    font-size: 3.8em;
+    opacity: 0.5;
+    letter-spacing: 4px;
+    font-weight: 700;
+    top: 30%;
+    left: 10%;
+    right: 90%;
+    bottom: 70%;
+}
+
+.fone p {
+    display: grid;
+    white-space: nowrap;
+    position: absolute;
+    font-family: "Pacifico", cursive;
+    font-weight: 400;
+    font-style: normal;
+    top: 25%;
+    left: 13%;
+    right: 87%;
+    bottom: 75%;
+    font-size: 4em;
+    font-weight: bold;
+    text-align: center;
+    text-shadow: 2px 2px 4px #000000;
+    z-index: 10;
+    color: #DEB887;
+}
+
+@media (max-width: 768px) {
+    .container {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "nav"
+            "img"
+            "fon";
+        gap: 15px;
+    }
+
+    .nav {
+        justify-items: center;
+    }
+
+    .nav a {
+        font-weight: 700;
+        font-size: 2rem;
+    }
+
+    .image p {
+        top: 55%;
+        left: 20%;
+        right: 80%;
+        bottom: 45%;
+        font-size: 2em;
+
+    }
+
+    .back {
+        font-size: 1.5em;
+        opacity: 0.35;
+        letter-spacing: 4px;
+        font-weight: 700;
+        top: 30%;
+        left: 10%;
+        right: 90%;
+        bottom: 70%;
+    }
+
+    .fone p {
+        top: 27%;
+        left: 15%;
+        right: 85%;
+        bottom: 73%;
+        font-size: 2em;
+        font-weight: bold;
+        text-align: center;
+    }
+
+    .adress {
+        top: 38%;
+        left: 13%;
+        right: 87%;
+        bottom: 62%;
+    }
+
+    .contacts {
+        top: 55%;
+        left: 13%;
+        right: 87%;
+    }
+}

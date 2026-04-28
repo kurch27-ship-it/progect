@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset=UTF-8>
+    <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="styles/styles3.css" type="text/css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Caveat:wght@400..700&family=Great+Vibes&family=Marck+Script&family=Pacifico&family=Rampart+One&family=Rubik+Doodle+Shadow&family=Rubik+Mono+One&display=swap"
+        rel="stylesheet">
+    <title>Анимация</title>
+</head>
+
+<body>
+    <div class="container">
+        <nav class="nav" aria-label="Меню разделов">
+            <a href="THEONE.html" title="Переход на главную страницу сайта">Главная</a>
+            <a href="ABOUTUS.html" title="Страница сайта, которая содержит информацию о пекарне">О нас</a>
+            <a href="MENU.html" title="Страница сайта, которая содержит информацию о меню пекарни">Меню</a>
+            <a href="INTERIER.html" title="Страница сайта, которая содержит информацию об интерьре пекарни">Интерьер</a>
+            <a href="OURPRODACTS.html"
+                title="Страница сайта, которая содержит информацию о продуктах, изготавливаемых в пекарне">Наши
+                продукты</a>
+            <a href="KONTAKTS.html"
+                title="Страница сайта, которая содержит информацию о контактах и страницах  в соц-сетях">Контакты</a>
+        </nav>
+        <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+        <div class="swiper">
+            <div class="swiper-wrapper">
+                <!-- Слайды -->
+                <div class="swiper-slide"><img src="interier/int1.webp" alt="Интерьер пекарни" title="Интерьер"></div>
+                <div class="swiper-slide"><img src="interier/int2.webp" alt="Интерьер пекарни" title="Интерьер"></div>
+                <div class="swiper-slide"><img src="interier/int3.jpg" alt="Интерьер пекарни" title="Интерьер"></div>
+                <div class="swiper-slide"><img src="interier/int4.jpg" alt="Интерьер пекарни" title="Интерьер"></div>
+                <div class="swiper-slide"><img src="interier/int5.jpg" alt="Интерьер пекарни" title="Интерьер"></div>
+                <div class="swiper-slide"><img src="interier/int6.jpg" alt="Интерьер пекарни" title="Интерьер"></div>
+
+            </div>
+        </div>
+
+        <!-- Навигационные кнопки -->
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+        <script>
+            const swiper = new Swiper('.swiper', {
+                effect: 'cube',
+                grabCursor: true,
+                cubeEffect: {
+                    shadow: false,
+                    slideShadows: false,
+                    shadowOffset: 20,
+                    shadowScale: 0.94,
+
+                },
+
+                navigation: {
+                    nextEl: '.swiper-button-next',
+                    prevEl: '.swiper-button-prev',
+                },
+
+
+            });
+        </script>
+    </div>
+</body>
+
+</html>
